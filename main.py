@@ -1,7 +1,7 @@
 import os
 
-LINE = "My smart fridge updated itself overnight and now won't open until I accept its new terms — the cloud went down and took my leftovers hostage."
+ENTRY = "I asked the AI to roast my code. It printed my commit history and said, 'No further comment needed.'"
 
 os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+with open("/output/entry.txt", "w") as f:
+    f.write(ENTRY.strip() + "\n")
